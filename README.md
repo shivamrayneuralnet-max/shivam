@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-reducing-dishes](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1402-reducing-dishes) |
 | [1480-running-sum-of-1d-array](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1480-running-sum-of-1d-array) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1732-find-the-highest-altitude](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0445-add-two-numbers-ii) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0059-spiral-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0867-transpose-matrix) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shivamrayneuralnet-max/shivam/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2326-spiral-matrix-iv](https://github.com/shivamrayneuralnet-max/shivam/tree/master/2326-spiral-matrix-iv) |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0239-sliding-window-maximum) |
 | [0622-design-circular-queue](https://github.com/shivamrayneuralnet-max/shivam/tree/master/0622-design-circular-queue) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/shivamrayneuralnet-max/shivam/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Monotonic Queue
 |  |
 | ------- |
